@@ -1,4 +1,4 @@
 *** Test Cases ***
 My 
-    Log    hellow world
+    Log    hellow world  test one two three
     
